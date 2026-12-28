@@ -1,4 +1,4 @@
-# Menghewuliji (孟和乌力吉 / Menghe Wuliji)
+# Mahesha (孟和乌力吉 / Menghe Wuliji)
 
 🎸 Mongolian musician · guitarist · khoomei learner
 🌾 From Baiyin Wula Sumu, Chifeng · living in Hohhot, Inner Mongolia
@@ -6,7 +6,9 @@
 
 ## About me
 
-I co-founded a Mongolian folk band in 2011 and played in it for 15 years — guitar, tobshuur, and the band's digital operations across YouTube, Spotify, Facebook, Instagram, SoundCloud, Bandcamp and more.
+I have painted since childhood and took the art exam for college. I studied Art Design at the Arts College of Inner Mongolia University (2006–2011). I started playing guitar in my first year of high school — painting gave me the eye, guitar gave me the voice.
+
+In 2011, the year I graduated, I co-founded a Mongolian folk band and played in it for 15 years — guitar, tobshuur, and the band's digital operations across YouTube, Spotify, Facebook, Instagram, SoundCloud, Bandcamp and more.
 
 Now I make my own music and videos: grassland scenes, my hometown mountain, my own guitar recordings. Music is how I express what I feel inside.
 
