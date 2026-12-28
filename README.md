@@ -1,4 +1,4 @@
-# Mahesha (孟和乌力吉 / Menghe Wuliji)
+# Menghewuliji (孟和乌力吉 / Menghe Wuliji)
 
 🎸 Mongolian musician · guitarist · khoomei learner
 🌾 From Baiyin Wula Sumu, Chifeng · living in Hohhot, Inner Mongolia
