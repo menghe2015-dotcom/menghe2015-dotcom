@@ -1,16 +1,40 @@
-## Hi there 👋
+# Mahesha (孟和乌力吉 / Menghe Wuliji)
 
-<!--
-**menghe2015-dotcom/menghe2015-dotcom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎸 Mongolian musician · guitarist · khoomei learner
+🌾 From Baiyin Wula Sumu, Chifeng · living in Hohhot, Inner Mongolia
+🎵 Inner Mongolia Art Theatre musician since 2018
 
-Here are some ideas to get you started:
+## About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I co-founded a Mongolian folk band in 2011 and played in it for 15 years — guitar, tobshuur, and the band's digital operations across YouTube, Spotify, Facebook, Instagram, SoundCloud, Bandcamp and more.
+
+Now I make my own music and videos: grassland scenes, my hometown mountain, my own guitar recordings. Music is how I express what I feel inside.
+
+I meditate every morning at 5:30. I am learning khoomei (Mongolian throat singing) and English, step by step.
+
+## What I do
+
+- 🎸 Guitar, bass, tobshuur, khoomei
+- 🎬 Short videos with Mongolian pastoral scenes and my own music
+- 📈 Systematic trading — trend following, strict stop-loss, position sizing, every trade recorded and reviewed
+- 🤖 Automated trading scripts (Python / Node.js, ccxt) on OKX and Binance
+- 🌍 Building toward a digital nomad life: slow travel, one country at a time, music everywhere
+
+## My principles
+
+> I don't want to rely on anyone or any unit. I want to be my own master.
+
+- Trade with the trend · No heavy positions · Always a stop-loss
+- First survive, then live from trading
+- Simple, peaceful life; find the true self within
+
+## Find me
+
+- YouTube: Nair band
+- Facebook: 奈热乐队 Nair
+- Instagram: @nair_band_ · @nair_mongol_band
+- Spotify / SoundCloud / Bandcamp: Nair band / 奈热乐队
+
+---
+
+*The blizzard will pass. Stand up again, and run in the sunshine.* 🐎
