@@ -32,7 +32,7 @@ I meditate every morning at 5:30. I am learning khoomei (Mongolian throat singin
 
 - YouTube: [Nair band](https://youtube.com/channel/UCXmaAUJJMM3kJMfEfPIQh9w)
 - Facebook: [奈热乐队 Nair](https://www.facebook.com/share/1DDvevDeDy/)
-- Instagram: @nair_band_ · @nair_mongol_band
+- Instagram: [@nair_band_](https://instagram.com/nair_band_) · [@nair_mongol_band](https://instagram.com/nair_mongol_band)
 - SoundCloud: [奈热乐队](https://on.soundcloud.com/AxvZhiYRE7XfTa0caJ)
 - Spotify: [Nair band](https://open.spotify.com/artist/17HnP283GGhFACASR8JwED)
 - Bandcamp: 奈热乐队
